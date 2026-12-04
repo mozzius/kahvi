@@ -37,25 +37,25 @@ Each suite's CI job on main rewrites its own row.
 
 <!-- benchmarks:start -->
 
-Benchmarks from the last run on main (2026-12-03, Kahvi d9a47a1372, GitHub-hosted runners):
+Benchmarks from the last run on main (2026-12-04, Kahvi 81f440e527, GitHub-hosted runners):
 median wall time per workload, with each engine's ratio to the baseline in brackets; lower is faster.
 History and engine versions are on the [bench-results](https://github.com/mozzius/kahvi/tree/bench-results) branch; see [bench/](bench/README.md).
 
 | Workload | kahvi | node | node-jitless | quickjs | boa | hermes |
 |---|---|---|---|---|---|---|
-| startup/empty | 0.003s (1.3x) | 0.021s (16.308x) | 0.019s (14.923x) | 0.001s | 0.009s (7.231x) | 0.003s (2.308x) |
-| octane/richards | 8.614s (4.952x) | 0.092s (0.039x) | 0.770s (0.443x) | 1.740s | 11.067s (4.746x) | 1.258s (0.539x) |
-| octane/deltablue | 9.280s (3.979x) | 0.095s (0.041x) | 1.045s (0.448x) | 2.332s | 12.084s (5.205x) | 1.375s (0.592x) |
-| octane/crypto | 19.834s (3.574x) | 0.157s (0.029x) | 3.679s (0.663x) | 5.550s | 25.784s (4.697x) | 3.025s (0.551x) |
-| octane/raytrace | 14.928s (4.174x) | 0.163s (0.046x) | 1.305s (0.365x) | 3.576s | 18.416s (5.156x) | 2.785s (0.78x) |
-| octane/earley-boyer | 17.814s (4.767x) | 0.330s (0.058x) | 1.248s (0.334x) | 3.737s | 40.743s (7.11x) | 3.555s (0.62x) |
-| octane/regexp | 16.584s (3.325x) | 0.272s (0.048x) | 0.656s (0.132x) | 4.987s | 34.663s (6.137x) | 2.818s (0.499x) |
-| octane/splay | 1.087s (2.307x) | 0.142s (0.288x) | 0.221s (0.449x) | 0.493s | 1.846s (3.745x) | 0.318s (0.646x) |
-| octane/navier-stokes | 7.105s (4.232x) | 0.103s (0.072x) | 1.290s (0.896x) | 1.439s | 6.533s (4.54x) | 1.189s (0.826x) |
-| realworld/acorn | 2.987s | 0.146s | 0.460s | – | – | – |
-| realworld/marked | 0.795s | 0.081s | 0.089s | – | – | – |
-| realworld/prettier | 11.900s | 0.376s | 1.034s | – | – | – |
-| realworld/terser | 10.466s | 0.431s | 0.893s | – | – | – |
+| startup/empty | 0.004s (3.0x) | 0.019s (13.429x) | 0.018s (13.0x) | 0.001s | 0.006s (4.5x) | 0.002s (1.5x) |
+| octane/richards | 8.769s (5.077x) | 0.058s (0.033x) | 0.776s (0.449x) | 1.727s | 8.324s (4.801x) | 0.940s (0.542x) |
+| octane/deltablue | 9.301s (3.999x) | 0.078s (0.045x) | 1.011s (0.435x) | 2.326s | 9.476s (5.419x) | 1.092s (0.625x) |
+| octane/crypto | 18.397s (3.731x) | 0.156s (0.027x) | 3.465s (0.703x) | 4.931s | 26.033s (4.579x) | 2.998s (0.527x) |
+| octane/raytrace | 14.520s (4.073x) | 0.124s (0.049x) | 1.289s (0.362x) | 3.565s | 14.403s (5.71x) | 1.851s (0.734x) |
+| octane/earley-boyer | 31.665s (4.297x) | 0.347s (0.049x) | 2.447s (0.332x) | 7.369s | 49.915s (7.111x) | 4.448s (0.634x) |
+| octane/regexp | 16.712s (3.296x) | 0.222s (0.044x) | 0.657s (0.13x) | 5.071s | 34.521s (6.877x) | 2.540s (0.506x) |
+| octane/splay | 1.587s (2.376x) | 0.107s (0.252x) | 0.195s (0.46x) | 0.425s | 1.449s (3.409x) | 0.315s (0.74x) |
+| octane/navier-stokes | 5.835s (3.99x) | 0.088s (0.096x) | 1.143s (1.257x) | 0.909s | 5.126s (5.636x) | 0.838s (0.921x) |
+| realworld/acorn | 4.705s | 0.126s | 0.436s | – | – | – |
+| realworld/marked | 1.255s | 0.075s | 0.087s | – | – | – |
+| realworld/prettier | 9.584s | 0.325s | 0.970s | – | – | – |
+| realworld/terser | 8.427s | 0.363s | 0.807s | – | – | – |
 
 <!-- benchmarks:end -->
 
